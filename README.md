@@ -35,6 +35,7 @@ git clone https://github.com/chocorowgar/2026_IntroComp_HW8.git
 cd 2026_IntroComp_HW8
 mysql -u username -p < data/create_starwar.sql
 mysql --local-infile=1 -u username -p starwar < data/load_starwar.sql
+mysql -u username -p starwar
 ```
 
 ### Playaround
@@ -69,6 +70,16 @@ mysql> SELECT * FROM Planets;
 10 rows in set (0.00 sec)
 
 mysql> source sample/1.sql
++------------------+
+| Character_Name   |
++------------------+
+| Han Solo         |
+| Lando Calrissian |
+| Princess Leia    |
+| Luke Skywalker   |
+| R2-D2            |
++------------------+
+5 rows in set (0.00 sec)
 ```
 You can also check more sample queries in [sample/](sample/) (they are helpful!). For more SQL commands, here is [a useful SQL tutorial](https://www.w3schools.com/sql/).
 
