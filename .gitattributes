@@ -1,0 +1,3 @@
+# Keep LF line endings so LOAD DATA ... LINES TERMINATED BY '\n' works on every OS
+*.csv text eol=lf
+*.sql text eol=lf
