@@ -31,8 +31,8 @@ After installation, load the database with `create_starwar.sql` and `load_starwa
 
 In the terminal
 ```
-git clone https://github.com/chocorowgar/2026_IntroCom_HW8.git
-cd 2026_IntroCom_HW8
+git clone https://github.com/chocorowgar/2026_IntroComp_HW8.git
+cd 2026_IntroComp_HW8
 mysql -u username -p < data/create_starwar.sql
 mysql --local-infile=1 -u username -p starwar < data/load_starwar.sql
 ```
