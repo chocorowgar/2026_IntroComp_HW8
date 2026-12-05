@@ -1,4 +1,4 @@
-# 2026_IntroCom_HW8
+# 2026_IntroComp_HW8
 SQL Assignment for Introduction to Computer (計算機概論), Fall 2026
 
 ## Introduction
@@ -119,6 +119,7 @@ Hand in a **.zip** file on ***NTU COOL*** before **2026/12/21 (Mon.) 23:59** in 
 
 ## Grading
 - 10 points for each question (100 points in total).
+
 ## Note
 - **The query results must not contain duplicate rows.**
 - The order of rows does not matter.
