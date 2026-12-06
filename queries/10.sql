@@ -1,2 +1,2 @@
--- 10. Who visited Endor in movie 3 and left later than Luke Skywalker did? (Character_Name)
+-- 10. Who visited Endor in movie 3 and left Endor later than Luke Skywalker left Endor in movie 3? (Character_Name)
 
