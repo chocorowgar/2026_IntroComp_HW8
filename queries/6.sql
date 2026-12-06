@@ -1,2 +1,2 @@
--- 6. For each movie, which planet(s) were visited by the highest number of different characters? List all of them if there is a tie. (Movie, Planet_Name)
+-- 6. Which characters have visited both Tatooine and Endor? (Character_Name)
 

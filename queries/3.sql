@@ -1,2 +1,2 @@
--- 3. Show the planet names and the total time characters spent on each planet across all movies. Only include planets that have been visited. (Planet_Name, Total_Time)
+-- 3. What is the total time Princess Leia spent on planets across all movies? (Total_Time)
 
