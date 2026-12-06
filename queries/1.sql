@@ -1,2 +1,2 @@
--- 1. How many different planets did Luke Skywalker visit in movie 3? (Count)
+-- 1. How many different planets did Luke Skywalker visit across all movies? (Count)
 

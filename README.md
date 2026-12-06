@@ -94,14 +94,14 @@ Each row of `TimeTable` is one **stay**: a character stays on a planet in a movi
 ## Requirement
 In this assignment you are asked to write SQL queries that answer the questions below (**one query per question**) and run them with MySQL. The names of the output columns are shown in the parentheses `()`.
 
-1. How many different planets did Luke Skywalker visit in movie 3? (Count)
+1. How many different planets did Luke Skywalker visit across all movies? (Count)
 2. Find all characters that have never visited any rebels-affiliated planets. (Name)
 3. What is the total time Princess Leia spent on planets across all movies? (Total_Time)
 4. Find distinct names of the planets visited by neutral-affiliated humans. (Planet_Name)
 5. Which planet(s) have not been visited by any characters in movie 2? (Name)
 6. Which characters have visited both Tatooine and Endor? (Character_Name)
 7. How many stays in TimeTable are on a planet with the same affiliation as the visiting character? (Times)
-8. In movie 3, what is the length of Han Solo's longest stay on a planet whose affiliation is different from his? (Max_Time)
+8. What is the length of Darth Vader's longest stay on a planet whose affiliation is different from his? (Max_Time)
 9. What is the average length of a stay on Dagobah? (Avg_Time)
 10. Who visited Endor in movie 3 and left Endor later than Luke Skywalker left Endor in movie 3? (Character_Name)
 
@@ -126,7 +126,7 @@ Hand in a **.zip** file on ***NTU COOL*** before **2026/12/21 (Mon.) 23:59** in 
 - **The query results must not contain duplicate rows.**
 - The order of rows does not matter.
 - **The column names must match the names in the parentheses** (use `AS` to rename a column if needed).
-- **Creating tables, temporary tables or views is not allowed.** Each file must contain exactly **one** SQL statement.
+- **Creating tables, temporary tables or views is not allowed.** Each file must contain exactly one SQL statement (a query combined with UNION / INTERSECT / EXCEPT counts as one statement).
 - Welcome for questioning via email: chocorowgar@cmlab.csie.ntu.edu.tw, binghuatsai@cmlab.csie.ntu.edu.tw
 
 ## Disclaimer
