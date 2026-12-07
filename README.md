@@ -98,7 +98,7 @@ In this assignment you are asked to write SQL queries that answer the questions 
 2. Find all characters that have never visited any rebels-affiliated planets. (Name)
 3. What is the total time Princess Leia spent on planets across all movies? (Total_Time)
 4. In movie 3, which characters had a stay that was longer than every stay of Luke Skywalker in movie 3? (Character_Name)
-5. Find the characters, other than Luke Skywalker, who visited every planet that Luke Skywalker visited in movie 2 (also in movie 2). (Name)
+5. Find the characters, other than Luke Skywalker, who visited in movie 2 every planet that Luke Skywalker visited in movie 2. (Name)
 6. Which characters have visited both Tatooine and Endor? (Character_Name)
 7. How many stays in TimeTable are on a planet with the same affiliation as the visiting character? (Times)
 8. On which planet did Darth Vader have his longest stay among the planets whose affiliation is different from his? List all of them if there is a tie. (Planet_Name)
